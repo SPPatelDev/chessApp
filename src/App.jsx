@@ -1,5 +1,5 @@
 import React from 'react'
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { HashRouter, Routes, Route } from 'react-router-dom'
 import { AppProvider } from './contexts/AppContext'
 import Navigation from './components/Layout/Navigation'
 import Home from './pages/Home'
@@ -12,7 +12,7 @@ import Parent from './pages/Parent'
 export default function App() {
   return (
     <AppProvider>
-      <BrowserRouter>
+      <HashRouter>
         <div className="max-w-md mx-auto relative min-h-screen">
           <Routes>
             <Route path="/" element={<Home />} />
@@ -24,7 +24,7 @@ export default function App() {
           </Routes>
           <Navigation />
         </div>
-      </BrowserRouter>
+      </HashRouter>
     </AppProvider>
   )
 }
